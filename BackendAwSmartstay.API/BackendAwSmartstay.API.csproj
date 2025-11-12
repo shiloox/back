@@ -34,8 +34,8 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="shared\Aplication\Internal\" />
+      <Folder Include="Accommodations\Interfaces\REST\AccommodationsType\Resources\" />
+      <Folder Include="Accommodations\Interfaces\REST\AccommodationsType\Transform\" />
     </ItemGroup>
-    
 
 </Project>
